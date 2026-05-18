@@ -1,0 +1,43 @@
+# API
+fastapi
+uvicorn[standard]
+python-socketio
+
+# Database
+tortoise-orm[asyncpg]
+aerich
+asyncpg
+pgvector
+
+# Queue & Scheduling
+arq
+apscheduler
+
+# Browser
+playwright
+
+# Agents
+langgraph
+langchain
+
+# AI / ML
+huggingface-hub
+sentence-transformers
+transformers
+
+# HTML Parsing
+beautifulsoup4
+lxml
+
+# OCR
+pytesseract
+
+# Utilities
+pydantic-settings
+python-dotenv
+httpx
+aiofiles
+loguru
+
+# Export
+pandas
